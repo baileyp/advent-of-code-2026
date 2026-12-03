@@ -14,4 +14,4 @@ Simple start, as expected.
 
 ## Part 2
 
-I mean, what do I say? It's the same solution really ¯\_(ツ)_/¯
+I mean, what do I say? It's the same solution really `¯\_(ツ)_/¯`
